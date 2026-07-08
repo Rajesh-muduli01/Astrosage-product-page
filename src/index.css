@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #080618;
+    color: #f0eaf8;
+    font-family: 'Hanken Grotesk', 'Noto Sans Symbols', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-variant-emoji: text;
+  }
+  * { box-sizing: border-box; }
+}
+
+@layer components {
+  .glass-card {
+    background: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.02) 100%);
+    border: 1px solid rgba(232,197,90,0.18);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  .glass-card-hover {
+    transition: all 0.3s ease;
+  }
+  .glass-card-hover:hover {
+    background: linear-gradient(135deg, rgba(255,255,255,0.09) 0%, rgba(255,255,255,0.04) 100%);
+    border-color: rgba(232,197,90,0.35);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.6), 0 0 20px rgba(232,197,90,0.1);
+    transform: translateY(-2px);
+  }
+  .gold-text {
+    background: linear-gradient(135deg, #e8c55a 0%, #c8941a 50%, #e8c55a 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .gold-shimmer {
+    background: linear-gradient(90deg, #c8941a 0%, #e8c55a 30%, #f0d878 50%, #e8c55a 70%, #c8941a 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .gold-shimmer:hover {
+    animation: shimmer 2.5s linear infinite;
+  }
+  .btn-gold {
+    background: linear-gradient(135deg, #c8941a 0%, #e8c55a 50%, #c8941a 100%);
+    background-size: 200% auto;
+    color: #080618;
+    font-weight: 700;
+    transition: all 0.3s ease;
+  }
+  .btn-gold:hover {
+    background-position: right center;
+    box-shadow: 0 0 20px rgba(232,197,90,0.4);
+    transform: translateY(-1px);
+  }
+  .btn-outline-gold {
+    border: 1px solid rgba(232,197,90,0.5);
+    color: #e8c55a;
+    transition: all 0.3s ease;
+  }
+  .btn-outline-gold:hover {
+    border-color: rgba(232,197,90,0.8);
+    background: rgba(232,197,90,0.08);
+    box-shadow: 0 0 12px rgba(232,197,90,0.2);
+  }
+  .nav-link {
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #8a7fa8;
+    font-weight: 500;
+    transition: color 0.2s ease;
+  }
+  .nav-link:hover { color: #e8c55a; }
+  .nav-link.active { color: #e8c55a; }
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #e8c55a;
+    font-weight: 600;
+  }
+  .star {
+    position: absolute;
+    border-radius: 50%;
+    background: #e0d5f0;
+  }
+}
